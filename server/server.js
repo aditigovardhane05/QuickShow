@@ -4,7 +4,7 @@ import 'dotenv/config.js'
 import connectDb from './configs/db.js'
 import {clerkMiddleware} from "@clerk/express"
 import { serve } from "inngest/express";
-import { inngest, functions } from "./inngest/inngest.js"
+import { inngest, functions } from "./innjest/innjest.js"
 
 const app = express()
 const port = 3000
